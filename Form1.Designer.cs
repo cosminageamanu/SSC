@@ -50,7 +50,6 @@
             txtSecretKey.Name = "txtSecretKey";
             txtSecretKey.Size = new Size(801, 23);
             txtSecretKey.TabIndex = 1;
-            txtSecretKey.TextChanged += txtSecretKey_TextChanged;
             // 
             // txtOutput
             // 

@@ -89,10 +89,5 @@ namespace HashImplementation
                 txtOutput.Text += "VERIFICATION STATUS: FAILED!\r\nThe signature is NOT valid. The data has been modified or does not belong to the right sender.";
             }
         }
-
-        private void txtSecretKey_TextChanged(object sender, EventArgs e)
-        {
-
-        }
     }
 }
